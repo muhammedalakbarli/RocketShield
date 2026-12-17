@@ -146,7 +146,7 @@ RocketShield/
 ```bash
 git clone https://github.com/muhammedalakbarli/RocketShield.git
 cd RocketShield
-pip install numpy filterpy matplotlib plotly folium scipy
+pip install -r requirements.txt
 ```
 
 ---
